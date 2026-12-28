@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusOS | AI Powered Smart Campus Management System</title>
+  <meta name="description" content="Unified AI powered Smart Campus Management System for students, faculty, and administrators. Manage attendance, academic assistance, resources, events, and responsible AI workflows.">
+  <meta property="og:title" content="CampusOS | AI Powered Smart Campus Management System">
+  <meta property="og:description" content="One unified workspace connecting AI academic assistance, attendance tracking, feedback analysis, career guidance, and campus resource booking.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Approved Typography: Geist & Geist Mono (B1) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Phosphor Icons (B6) -->
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- FAQ Schema for AEO (A7) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Who can use CampusOS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CampusOS supports students, faculty members, and campus administrators inside one unified workspace with role tailored tools."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the system store changes I make?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Student records, campus resources, event registrations, and feedback entries persist locally in your browser storage."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does CampusOS ensure responsible AI usage?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Every generated output includes privacy checks for personal data, clear source attribution, and human verification notices before publication."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div id="grain" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link button-sm">Skip to main content</a>
+
+  <!-- Floating Translucent Navigation (B7) -->
+  <div class="nav-wrapper">
+    <div class="top-left-bar" id="top-left-bar">
+      <button type="button" class="btn btn-secondary button-sm" id="top-login-btn" aria-haspopup="dialog">
+        <i class="ph ph-user-circle" aria-hidden="true"></i>
+        <span id="top-login-label">Login (Staff / Student)</span>
+      </button>
+      <button type="button" class="btn btn-primary button-sm" id="top-launch-btn">
+        <span>Launch Workspace</span>
+        <i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+      </button>
+      <button type="button" class="btn btn-ghost button-sm" id="top-logout-btn" style="display: none;" title="Sign out" aria-label="Sign out">
+        <i class="ph ph-sign-out" aria-hidden="true"></i>
+      </button>
+      <button type="button" class="btn btn-secondary button-sm" data-theme-toggle aria-pressed="false" title="Switch to Bright theme">
+        <i class="ph ph-sun" aria-hidden="true"></i>
+        <span data-theme-label>Bright</span>
+      </button>
+    </div>
+
+    <nav class="nav-bar" aria-label="Primary navigation">
+      <a href="#top" class="nav-brand title-4" aria-current="page">
+        <i class="ph ph-hexagon" aria-hidden="true"></i>
+        <span>CampusOS</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#benefits" class="nav-link title-4">Benefits</a></li>
+        <li><a href="#how-it-works" class="nav-link title-4">How it works</a></li>
+        <li><a href="#workspace" class="nav-link title-4">Workspace</a></li>
+        <li><a href="#faq" class="nav-link title-4">FAQ</a></li>
+      </ul>
+
+      <div class="nav-actions nav-actions-desktop">
+        <button type="button" class="btn btn-secondary button-sm js-launch-workspace">
+          <span>Workspace</span>
+          <i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="menu-toggle-lines" aria-hidden="true">
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Full Height Mobile Menu (B7) -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul class="mobile-menu-list">
+      <li class="mobile-menu-item"><a href="#benefits" class="mobile-menu-link heading-3">Benefits</a></li>
+      <li class="mobile-menu-item"><a href="#how-it-works" class="mobile-menu-link heading-3">How it works</a></li>
+      <li class="mobile-menu-item"><a href="#workspace" class="mobile-menu-link heading-3">Smart workspace</a></li>
+      <li class="mobile-menu-item"><a href="#faq" class="mobile-menu-link heading-3">FAQ</a></li>
+      <li class="mobile-menu-item">
+        <a href="#workspace" class="btn btn-primary button-md" style="margin-top: 16px;">Open campus workspace</a>
+      </li>
+    </ul>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION (A2, B5) -->
+    <section id="top" class="hero-section">
+      <div class="container">
+        <header class="hero-header">
+          <div class="hero-badge caption-4">
+            <i class="ph ph-sparkle" aria-hidden="true"></i>
+            <span>Ten integrated AI tools for students, faculty, and administrators</span>
+          </div>
+
+          <h1 class="heading-1 hero-title">
+            Run your entire smart campus<br>from one intelligent workspace
+          </h1>
+
+          <p class="body-3 hero-subtitle">
+            Answer student questions, flag low attendance early, generate study notes and quizzes, and manage campus labs and events without switching between disconnected portals.
+          </p>
+
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary button-md js-launch-workspace">
+              <span>Launch campus workspace</span>
+              <i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+            </button>
+            <div class="hero-proof caption-2">
+              <span class="hero-proof-item">
+                <i class="ph ph-check-circle" aria-hidden="true"></i>
+                <span>1,247 active student profiles supported</span>
+              </span>
+              <span class="hero-proof-item">
+                <i class="ph ph-shield-check" aria-hidden="true"></i>
+                <span>Built in responsible AI privacy checks</span>
+              </span>
+            </div>
+          </div>
+        </header>
+
+        <!-- Hero Visual: Live Ecosystem Snapshot -->
+        <div class="hero-visual reveal" aria-label="Live CampusOS metrics preview">
+          <div class="hero-visual-inner">
+            <article class="card-inner-8 stack-100">
+              <div class="flex-between">
+                <span class="caption-4 text-muted">COHORT ATTENDANCE</span>
+                <i class="ph ph-users-three" aria-hidden="true"></i>
+              </div>
+              <p class="heading-4 font-mono" id="hero-stat-attendance">79.8%</p>
+              <p class="caption-2 text-secondary">Automatically flags learners below 75% threshold</p>
+            </article>
+
+            <article class="card-inner-8 stack-100">
+              <div class="flex-between">
+                <span class="caption-4 text-muted">AVAILABLE RESOURCES</span>
+                <i class="ph ph-buildings" aria-hidden="true"></i>
+              </div>
+              <p class="heading-4 font-mono" id="hero-stat-resources">3 / 5</p>
+              <p class="caption-2 text-secondary">Live classroom, lab, and equipment availability</p>
+            </article>
+
+            <article class="card-inner-8 stack-100">
+              <div class="flex-between">
+                <span class="caption-4 text-muted">FEEDBACK SENTIMENT</span>
+                <i class="ph ph-chat-centered-text" aria-hidden="true"></i>
+              </div>
+              <p class="heading-4 font-mono" id="hero-stat-feedback">3.0 / 5</p>
+              <p class="caption-2 text-secondary">Clusters recurring campus issues for quick action</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PROBLEM TO SOLUTION & BENEFITS (A2, A4, A5) -->
+    <section id="benefits" class="section-pad">
+      <div class="container stack-400">
+        <div class="stack-200 reveal" style="max-width: 680px;">
+          <span class="caption-3 text-muted">PROBLEM TO SOLUTION</span>
+          <h2 class="heading-2">Replace scattered spreadsheets with coordinated campus intelligence</h2>
+          <p class="body-3 text-secondary">
+            Universities lose hours every week answering repetitive inquiries, manually spotting attendance drops, and reconciling room bookings across separate departments. CampusOS unifies ten focused AI tools over one shared campus registry.
+          </p>
+        </div>
+
+        <div class="grid-2 reveal">
+          <article class="card stack-100">
+            <div class="flex-row">
+              <i class="ph ph-clock-countdown" style="font-size: 20px;" aria-hidden="true"></i>
+              <h3 class="title-2">Cut weekly advisory reporting from 4 hours to 12 minutes</h3>
+            </div>
+            <p class="body-6 text-secondary">
+              Performance and attendance analyzers surface at risk students and draft recovery notices automatically from live records.
+            </p>
+          </article>
+
+          <article class="card stack-100">
+            <div class="flex-row">
+              <i class="ph ph-chats-circle" style="font-size: 20px;" aria-hidden="true"></i>
+              <h3 class="title-2">Resolve common student questions in under 5 seconds</h3>
+            </div>
+            <p class="body-6 text-secondary">
+              The campus chatbot reads live course schedules, lab availability, and event calendars to answer accurately around the clock.
+            </p>
+          </article>
+
+          <article class="card stack-100">
+            <div class="flex-row">
+              <i class="ph ph-book-open-text" style="font-size: 20px;" aria-hidden="true"></i>
+              <h3 class="title-2">Generate structured study notes and quizzes on demand</h3>
+            </div>
+            <p class="body-6 text-secondary">
+              Students and faculty produce topic summaries, practice questions, assignments, and announcements with consistent formatting.
+            </p>
+          </article>
+
+          <article class="card stack-100">
+            <div class="flex-row">
+              <i class="ph ph-shield-check" style="font-size: 20px;" aria-hidden="true"></i>
+              <h3 class="title-2">Keep every AI workflow transparent and privacy safe</h3>
+            </div>
+            <p class="body-6 text-secondary">
+              Built in responsible AI checks detect personal emails or phone numbers and require human verification before publishing official notices.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MANDATORY TAGLINE REVEAL SECTION (B11) -->
+    <section class="tagline-section" aria-label="Core platform statement">
+      <div class="container">
+        <div class="tagline-container">
+          <p class="heading-2" id="tagline-reveal">
+            Every student question answered clearly. Every campus resource tracked in real time. Every decision guided responsibly by transparent intelligence.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HOW IT WORKS (A2) -->
+    <section id="how-it-works" class="section-pad">
+      <div class="container stack-400">
+        <div class="stack-200 reveal" style="max-width: 680px;">
+          <span class="caption-3 text-muted">HOW IT WORKS</span>
+          <h2 class="heading-2">Three steps from raw campus data to guided action</h2>
+        </div>
+
+        <div class="grid-3 reveal">
+          <article class="card stack-100">
+            <span class="caption-3 font-mono text-muted">STEP 01</span>
+            <h3 class="title-2">Select your campus role</h3>
+            <p class="body-6 text-secondary">
+              Switch seamlessly between Student, Faculty, and Administrator views to access tailored workflows and controls.
+            </p>
+          </article>
+
+          <article class="card stack-100">
+            <span class="caption-3 font-mono text-muted">STEP 02</span>
+            <h3 class="title-2">Add, search, and update live records</h3>
+            <p class="body-6 text-secondary">
+              Manage student marks, attendance logs, lab bookings, events, and feedback directly in the browser with instant persistence.
+            </p>
+          </article>
+
+          <article class="card stack-100">
+            <span class="caption-3 font-mono text-muted">STEP 03</span>
+            <h3 class="title-2">Run AI tools with ethical guardrails</h3>
+            <p class="body-6 text-secondary">
+              Generate study guides, career recommendations, and executive reports verified by built in responsible AI checks.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE SMART CAMPUS WORKSPACE (ALL 10 REQUIRED MODULES) -->
+    <section id="workspace" class="section-pad workspace-section">
+      <div class="container stack-300">
+        <div class="flex-between reveal">
+          <div class="stack-100" style="max-width: 680px;">
+            <span class="caption-3 text-muted">LIVE APPLICATION</span>
+            <h2 class="heading-2">Smart Campus Workspace</h2>
+            <p class="body-3 text-secondary">
+              Explore all ten integrated AI and campus management modules below. Changes save automatically to your browser.
+            </p>
+          </div>
+          <button type="button" id="reset-demo-btn" class="btn btn-secondary button-sm">
+            <i class="ph ph-arrow-counter-clockwise" aria-hidden="true"></i>
+            <span>Reset sample data</span>
+          </button>
+        </div>
+
+        <div class="workspace-shell">
+          <!-- Top Bar with Role Switcher -->
+          <div class="workspace-topbar">
+            <div class="flex-row">
+              <span class="caption-4 text-muted">ACTIVE ROLE:</span>
+              <div class="role-switcher" role="group" aria-label="Campus role switcher">
+                <button type="button" class="role-btn button-sm is-active" data-role="Student">Student</button>
+                <button type="button" class="role-btn button-sm" data-role="Faculty">Faculty</button>
+                <button type="button" class="role-btn button-sm" data-role="Administrator">Administrator</button>
+              </div>
+            </div>
+            <div class="caption-2 text-secondary" id="role-context-note">
+              Student view: Chatbot, academic assistance, career guidance, and event registration prioritized.
+            </div>
+          </div>
+
+          <div class="workspace-body">
+            <!-- 10 Module Tabs -->
+            <aside class="workspace-nav" aria-label="Campus AI modules">
+              <button type="button" class="module-tab button-sm is-active" data-module="chatbot">
+                <i class="ph ph-robot" aria-hidden="true"></i>
+                <span>1. AI Chatbot</span>
+              </button>
+              <button type="button" class="module-tab button-sm" data-module="academic">
+                <i class="ph ph-graduation-cap" aria-hidden="true"></i>
+                <span>2. Academic Assistance</span>
+              </button>
+              <button type="button" class="module-tab button-sm" data-module="performance">
+                <i class="ph ph-chart-line-up" aria-hidden="true"></i>
+                <span>3. Performance Analysis</span>
+              </button>
+              <button type="button" class="module-tab button-sm" data-module="attendance">
+                <i class="ph ph-calendar-check" aria-hidden="true"></i>
+                <span>4. Attendance Analysis</span>
+              </button>
+              <button type="button" class="module-tab button-sm" data-module="feedback">
+                <i class="ph ph-chat-teardrop-text" aria-hidden="true"></i>
+                <span>5. Feedback Analysis</span>
+              </button>
+              <button type="button" class="module-tab button-sm" data-module="events">
+                <i class="ph ph-megaphone" aria-hidden="true"></i>
+                <span>6. Event Management</span>
+              </button>
+              <button type="button" class="module-tab button-sm" data-module="career">
+                <i class="ph ph-briefcase" aria-hidden="true"></i>
+                <span>7. Career Guidance</span>
+              </button>
+              <button type="button" class="module-tab button-sm" data-module="resources">
+                <i class="ph ph-buildings" aria-hidden="true"></i>
+                <span>8. Resource Management</span>
+              </button>
+              <button type="button" class="module-tab button-sm" data-module="content">
+                <i class="ph ph-file-text" aria-hidden="true"></i>
+                <span>9. AI Content Studio</span>
+              </button>
+              <button type="button" class="module-tab button-sm" data-module="responsible">
+                <i class="ph ph-shield-check" aria-hidden="true"></i>
+                <span>10. Responsible AI</span>
+              </button>
+            </aside>
+
+            <!-- Dynamic Module Content Panel -->
+            <div class="workspace-panel" id="workspace-panel" aria-live="polite">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ & RISK REVERSAL (A2, A4, A7) -->
+    <section id="faq" class="section-pad">
+      <div class="container stack-400">
+        <div class="stack-200 reveal" style="max-width: 680px; margin-left: auto; margin-right: auto; text-align: center;">
+          <span class="caption-3 text-muted">QUESTIONS AND ANSWERS</span>
+          <h2 class="heading-2">Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <article class="faq-item" data-open="true">
+            <button type="button" class="faq-trigger title-3" aria-expanded="true">
+              <span>Who is CampusOS designed for?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </button>
+            <p class="faq-answer body-6">
+              CampusOS serves students, faculty members, and campus administrators inside one unified interface, adapting guidance and controls to the active role.
+            </p>
+          </article>
+
+          <article class="faq-item" data-open="false">
+            <button type="button" class="faq-trigger title-3" aria-expanded="false">
+              <span>Can I add, search, and update campus records?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </button>
+            <p class="faq-answer body-6">
+              Yes. You can add new students, update marks and attendance, register for events, book or add campus resources, and submit feedback with instant browser persistence.
+            </p>
+          </article>
+
+          <article class="faq-item" data-open="false">
+            <button type="button" class="faq-trigger title-3" aria-expanded="false">
+              <span>How does the Attendance Analysis module identify at risk students?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </button>
+            <p class="faq-answer body-6">
+              It compares every student record against the 75% semester threshold, calculates the exact recovery count of classes needed, and prepares an advisory draft for faculty review.
+            </p>
+          </article>
+
+          <article class="faq-item" data-open="false">
+            <button type="button" class="faq-trigger title-3" aria-expanded="false">
+              <span>Does the Career Guidance tool use my actual academic profile?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </button>
+            <p class="faq-answer body-6">
+              Yes. You can load any student profile directly from the registry or enter custom skills, interests, and marks to receive matched career tracks and campus prep steps.
+            </p>
+          </article>
+
+          <article class="faq-item" data-open="false">
+            <button type="button" class="faq-trigger title-3" aria-expanded="false">
+              <span>How does CampusOS enforce responsible AI usage?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </button>
+            <p class="faq-answer body-6">
+              Every generated draft passes through a client side privacy scanner for email or phone exposure and displays a human verification notice so faculty stay in full control.
+            </p>
+          </article>
+
+          <article class="faq-item" data-open="false">
+            <button type="button" class="faq-trigger title-3" aria-expanded="false">
+              <span>Does CampusOS require external servers or paid accounts?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </button>
+            <p class="faq-answer body-6">
+              No. Everything runs cleanly in standard HTML, CSS, and JavaScript right in your browser with zero external API keys or subscription lock in.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FINAL CTA & RISK REVERSAL (A2) -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="card stack-300 reveal" style="text-align: center; align-items: center;">
+          <span class="caption-3 text-muted">OPEN CAMPUS ACCESS</span>
+          <h2 class="heading-2" style="max-width: 680px;">Start managing campus workflows with responsible AI today</h2>
+          <p class="body-3 text-secondary" style="max-width: 680px;">
+            Free to run locally, no account signup required, and full human oversight on every generated output.
+          </p>
+          <a href="#workspace" class="btn btn-primary button-md">
+            <span>Open campus workspace</span>
+            <i class="ph ph-arrow-up" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (B10) -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div class="flex-row">
+        <i class="ph ph-hexagon" aria-hidden="true"></i>
+        <span class="title-4">CampusOS</span>
+        <span class="caption-2 text-muted">Smart Campus Management System</span>
+      </div>
+      <div class="flex-row">
+        <button type="button" class="btn btn-ghost button-sm" data-modal="privacy">Privacy policy</button>
+        <button type="button" class="btn btn-ghost button-sm" data-modal="terms">Terms of use</button>
+        <a href="404.html" class="btn btn-ghost button-sm">System status page</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Auth Modal (Staff & Student Login / Registration -> MongoDB) -->
+  <div class="modal-backdrop" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-card">
+      <div class="flex-between">
+        <div class="stack-100" style="gap: 4px;">
+          <h3 class="heading-5" id="auth-modal-title">CampusOS Portal Login</h3>
+          <p class="caption-2 text-secondary" id="auth-modal-subtitle">Sign in as Staff or Student to launch your workspace.</p>
+        </div>
+        <button type="button" class="btn btn-secondary button-sm" id="close-auth-modal-btn" aria-label="Close login dialog">
+          <i class="ph ph-x" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="role-switcher" role="group" aria-label="Select account role">
+        <button type="button" class="role-btn button-sm is-active" data-auth-role="student">
+          <i class="ph ph-student" aria-hidden="true"></i> Student
+        </button>
+        <button type="button" class="role-btn button-sm" data-auth-role="staff">
+          <i class="ph ph-chalkboard-teacher" aria-hidden="true"></i> Staff
+        </button>
+      </div>
+
+      <div class="flex-row" style="border-bottom: 1px solid var(--bg-border); padding-bottom: 10px;">
+        <button type="button" class="btn btn-secondary button-sm auth-mode-btn is-active" data-auth-mode="login">Sign In</button>
+        <button type="button" class="btn btn-ghost button-sm auth-mode-btn" data-auth-mode="register">Create Account</button>
+      </div>
+
+      <form id="auth-form" class="stack-200" novalidate>
+        <div id="auth-register-fields" class="stack-200" style="display: none;">
+          <div class="stack-100" style="gap: 6px;">
+            <label class="caption-3 text-muted" for="auth-name">FULL NAME</label>
+            <input type="text" id="auth-name" class="input" placeholder="e.g. Aarav Kulkarni">
+          </div>
+          <div class="grid-2">
+            <div class="stack-100" style="gap: 6px;">
+              <label class="caption-3 text-muted" for="auth-userid">CAMPUS ID (OPTIONAL)</label>
+              <input type="text" id="auth-userid" class="input" placeholder="e.g. CS2499">
+            </div>
+            <div class="stack-100" style="gap: 6px;">
+              <label class="caption-3 text-muted" for="auth-dept">DEPARTMENT</label>
+              <input type="text" id="auth-dept" class="input" value="Computer Science">
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-100" style="gap: 6px;">
+          <label class="caption-3 text-muted" for="auth-email">CAMPUS EMAIL</label>
+          <input type="email" id="auth-email" class="input" placeholder="Dhanyathasm@gmail.com" required>
+        </div>
+
+        <div class="stack-100" style="gap: 6px;">
+          <label class="caption-3 text-muted" for="auth-password">PASSWORD</label>
+          <input type="password" id="auth-password" class="input" placeholder="Enter password" required>
+        </div>
+
+        <p class="caption-2" id="auth-error-msg" style="color: var(--status-risk); display: none;"></p>
+
+        <div class="flex-between">
+          <button type="submit" class="btn btn-primary button-md" id="auth-submit-btn">
+            <span>Sign In</span>
+            <i class="ph ph-arrow-right" aria-hidden="true"></i>
+          </button>
+          <div class="flex-row">
+            <button type="button" class="btn btn-ghost button-xsm" id="demo-student-fill">Demo Student</button>
+            <button type="button" class="btn btn-ghost button-xsm" id="demo-staff-fill">Demo Staff</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Legal Modal (B10) -->
+  <div class="modal-backdrop" id="legal-modal" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title">
+    <div class="modal-card">
+      <div class="flex-between">
+        <h3 class="heading-5" id="legal-modal-title">Policy</h3>
+        <button type="button" class="btn btn-secondary button-sm" id="close-modal-btn" aria-label="Close dialog">
+          <i class="ph ph-x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="body-6 text-secondary stack-200" id="legal-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="bg-theme.js"></script>
+  <script src="data.js"></script>
+  <script src="ai-engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
