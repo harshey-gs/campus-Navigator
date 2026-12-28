@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f0a"
+  },
+  "id": "RES101",
+  "name": "AI Compute Lab 1",
+  "type": "Laboratory",
+  "capacity": 42,
+  "status": "Available",
+  "custodian": "Dr. Kavita Rao",
+  "nextSlot": "Today 02:00 PM"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f0b"
+  },
+  "id": "RES102",
+  "name": "Seminar Hall Chanakya",
+  "type": "Auditorium",
+  "capacity": 180,
+  "status": "Booked",
+  "custodian": "Events Office",
+  "nextSlot": "Tomorrow 10:30 AM"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f0c"
+  },
+  "id": "RES103",
+  "name": "Electronics Prototyping Bench",
+  "type": "Equipment",
+  "capacity": 16,
+  "status": "Available",
+  "custodian": "Dr. Siddharth Iyer",
+  "nextSlot": "Today 04:00 PM"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f0d"
+  },
+  "id": "RES104",
+  "name": "Lecture Room B204",
+  "type": "Classroom",
+  "capacity": 70,
+  "status": "Maintenance",
+  "custodian": "Campus Facilities",
+  "nextSlot": "Monday 09:00 AM"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f0e"
+  },
+  "id": "RES105",
+  "name": "Portable 4K Lecture Capture Kit",
+  "type": "Equipment",
+  "capacity": 4,
+  "status": "Available",
+  "custodian": "Media Cell",
+  "nextSlot": "Immediate Pickup"
+}]

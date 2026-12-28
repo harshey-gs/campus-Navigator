@@ -1,0 +1,33 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f0f"
+  },
+  "id": "FB01",
+  "student": "Anonymous",
+  "category": "Wi-Fi and IT",
+  "rating": 2,
+  "comment": "Hostel Block C Wi-Fi drops frequently during evening online quizzes.",
+  "date": "2026-11-24"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f10"
+  },
+  "id": "FB02",
+  "student": "Dhanyatha S M",
+  "category": "Teaching",
+  "rating": 5,
+  "comment": "CS301 AI Foundations lab exercises are clear and practical.",
+  "date": "2026-11-23"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f11"
+  },
+  "id": "FB03",
+  "student": "Anonymous",
+  "category": "Facilities",
+  "rating": 2,
+  "comment": "Projector bulb in Room B204 is dim and AC vents need servicing.",
+  "date": "2026-11-22"
+}]

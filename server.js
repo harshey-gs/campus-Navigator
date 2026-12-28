@@ -12,7 +12,36 @@ const DB_NAME = process.env.MONGODB_DB || 'campusos';
 app.use(express.json({ limit: '1mb' }));
 app.use(express.static(path.join(__dirname)));
 
+app.use(async (req, res, next) => {
+  try {
+    await connectToDatabase();
+    next();
+  } catch (error) {
+    console.error('MongoDB connection failed:', error);
+    res.status(500).json({ error: 'Database connection failed.' });
+  }
+});
+
 let db;
+let dbPromise;
+
+async function connectToDatabase() {
+  if (db) return db;
+
+  if (!dbPromise) {
+    dbPromise = (async () => {
+      const client = new MongoClient(MONGODB_URI);
+      await client.connect();
+      db = client.db(DB_NAME);
+      return db;
+    })().catch((error) => {
+      dbPromise = null;
+      throw error;
+    });
+  }
+
+  return dbPromise;
+}
 
 function hashPassword(password, salt = crypto.randomBytes(16).toString('hex')) {
   const hash = crypto.scryptSync(String(password), salt, 64).toString('hex');
@@ -893,17 +922,10 @@ app.post('/api/cafeteria/book', requireAuth, async (req, res) => {
   }
 });
 
-async function start() {
-  const client = new MongoClient(MONGODB_URI);
-  await client.connect();
-  db = client.db(DB_NAME);
-  await seedDatabase();
+if (require.main === module) {
   app.listen(PORT, () => {
-    console.log(`CampusOS server running at http://localhost:${PORT} (MongoDB: ${DB_NAME})`);
+    console.log(`CampusOS server running at http://localhost:${PORT}`);
   });
 }
 
-start().catch(err => {
-  console.error('Failed to start CampusOS server:', err);
-  process.exit(1);
-});
+module.exports = app;

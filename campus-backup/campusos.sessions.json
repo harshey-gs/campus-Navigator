@@ -1,0 +1,126 @@
+[{
+  "_id": {
+    "$oid": "6b125abd5b0b28ec140c1f25"
+  },
+  "token": "d325f8c70aba32bb177affc7861d6da041501ea6630b15529cd0effc597f12e3",
+  "userId": "CS2401",
+  "role": "student",
+  "createdAt": {
+    "$date": "2026-12-04T06:16:29.593Z"
+  },
+  "expiresAt": {
+    "$date": "2026-12-11T06:16:29.593Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b125abd5b0b28ec140c1f26"
+  },
+  "token": "4d3e618c95f3515a1695d3f046a660364efa96426594b403aadc561f207bdff7",
+  "userId": "STF101",
+  "role": "staff",
+  "createdAt": {
+    "$date": "2026-12-04T06:16:29.698Z"
+  },
+  "expiresAt": {
+    "$date": "2026-12-11T06:16:29.698Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b12deb16b9ba89686031054"
+  },
+  "token": "16015eb008327656830a171b1ecb34e499cfd19c0045c1db1993cb8bed3654aa",
+  "userId": "STF101",
+  "role": "staff",
+  "createdAt": {
+    "$date": "2026-12-04T15:39:29.731Z"
+  },
+  "expiresAt": {
+    "$date": "2026-12-11T15:39:29.731Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2d3167730c5c277d369203"
+  },
+  "token": "2362f269833b9ab29ed6acb1fd65d870c58fc76dfc040a3a234f9a4599fc4a63",
+  "userId": "CS2401",
+  "role": "student",
+  "createdAt": {
+    "$date": "2026-12-24T14:51:19.223Z"
+  },
+  "expiresAt": {
+    "$date": "2026-12-31T14:51:19.223Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2d37831689c7d59b7531d6"
+  },
+  "token": "6121c8526f7ba956c1cc294158938a00b58b52fb9e09fb131e3d6b1b9ff1881e",
+  "userId": "CS2401",
+  "role": "student",
+  "createdAt": {
+    "$date": "2026-12-24T15:17:23.364Z"
+  },
+  "expiresAt": {
+    "$date": "2026-12-31T15:17:23.364Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2d37831689c7d59b7531d7"
+  },
+  "token": "ff8e18bdd8c642fdd5a4f115c8eb20a97c2a43a3ebbc717d2c097e23a7366184",
+  "userId": "STF101",
+  "role": "staff",
+  "createdAt": {
+    "$date": "2026-12-24T15:17:23.421Z"
+  },
+  "expiresAt": {
+    "$date": "2026-12-31T15:17:23.421Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2d3e591689c7d59b7531d8"
+  },
+  "token": "a0998160b9e72bf061bcac083ecaa557e60a97ea8ecb19d5c5a64b3b99e8e3c0",
+  "userId": "STF101",
+  "role": "staff",
+  "createdAt": {
+    "$date": "2026-12-24T15:46:33.580Z"
+  },
+  "expiresAt": {
+    "$date": "2026-12-31T15:46:33.580Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2d6c681689c7d59b7531d9"
+  },
+  "token": "6ad9d02b68dfb9d46ba8fe89b2dc16b6a6bda593f8c50a62ac43dbbb84317b0b",
+  "userId": "CS2401",
+  "role": "student",
+  "createdAt": {
+    "$date": "2026-12-24T19:03:04.542Z"
+  },
+  "expiresAt": {
+    "$date": "2026-12-31T19:03:04.542Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b3117b93ca7647ff68dab37"
+  },
+  "token": "bec380396f0026a54e663021066db031ecb731e01e69acd72c6704e2bcc43726",
+  "userId": "CS2401",
+  "role": "student",
+  "createdAt": {
+    "$date": "2026-12-27T13:50:49.476Z"
+  },
+  "expiresAt": {
+    "$date": "2027-01-03T13:50:49.475Z"
+  }
+}]

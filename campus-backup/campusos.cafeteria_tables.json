@@ -1,0 +1,100 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f1d"
+  },
+  "id": "T1",
+  "label": "Table T1",
+  "seats": 2,
+  "zone": "Window Deck",
+  "status": "Available"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f1e"
+  },
+  "id": "T2",
+  "label": "Table T2",
+  "seats": 2,
+  "zone": "Window Deck",
+  "status": "Available"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f1f"
+  },
+  "id": "T3",
+  "label": "Table T3",
+  "seats": 4,
+  "zone": "Central Atrium",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f20"
+  },
+  "id": "T4",
+  "label": "Table T4",
+  "seats": 4,
+  "zone": "Central Atrium",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f21"
+  },
+  "id": "T5",
+  "label": "Table T5",
+  "seats": 6,
+  "zone": "Group Booth",
+  "status": "Available"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f22"
+  },
+  "id": "T6",
+  "label": "Table T6",
+  "seats": 4,
+  "zone": "Quiet Study Pod",
+  "status": "Available"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f23"
+  },
+  "id": "T7",
+  "label": "Table T7",
+  "seats": 2,
+  "zone": "Courtyard Patio",
+  "status": "Available"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f24"
+  },
+  "id": "T8",
+  "label": "Table T8",
+  "seats": 6,
+  "zone": "Courtyard Patio",
+  "status": "Available"
+},
+{
+  "_id": {
+    "$oid": "6b19317a55b72357ac113102"
+  },
+  "id": "T9",
+  "label": "Table T9",
+  "seats": 8,
+  "zone": "Courtyard Patio",
+  "status": "Available"
+},
+{
+  "_id": {
+    "$oid": "6b1931bf55b72357ac113103"
+  },
+  "id": "T10",
+  "label": "Table T10",
+  "seats": 8,
+  "zone": "Window Deck",
+  "status": "Available"
+}]

@@ -1,0 +1,48 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1efb"
+  },
+  "code": "CS301",
+  "title": "Artificial Intelligence Foundations",
+  "faculty": "Dr. Kavita Rao",
+  "schedule": "Mon, Wed 10:00 AM",
+  "room": "Block B Room 204",
+  "enrolled": 64,
+  "credits": 4
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1efc"
+  },
+  "code": "CS305",
+  "title": "Database Management Systems",
+  "faculty": "Prof. Vikram Joshi",
+  "schedule": "Tue, Thu 11:30 AM",
+  "room": "Block A Lab 3",
+  "enrolled": 58,
+  "credits": 4
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1efd"
+  },
+  "code": "EC202",
+  "title": "Digital Signal Processing",
+  "faculty": "Dr. Siddharth Iyer",
+  "schedule": "Mon, Fri 02:00 PM",
+  "room": "Electronics Wing 108",
+  "enrolled": 47,
+  "credits": 3
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1efe"
+  },
+  "code": "ME304",
+  "title": "Thermal Engineering",
+  "faculty": "Prof. Rajeshwari Kulkarni",
+  "schedule": "Wed, Fri 09:00 AM",
+  "room": "Mechanical Block 112",
+  "enrolled": 52,
+  "credits": 4
+}]

@@ -1,0 +1,84 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f12"
+  },
+  "id": "NTF01",
+  "title": "End Semester Exam Timetable Published",
+  "message": "CS301, CS305, EC202, and ME304 exam dates are live. Check Examination System for hall details.",
+  "audience": "all",
+  "type": "exam",
+  "readBy": [],
+  "createdAt": {
+    "$date": "2026-12-04T03:15:39.761Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f13"
+  },
+  "id": "NTF02",
+  "title": "Attendance Threshold Alert",
+  "message": "Students below 75% attendance must meet their Faculty Advisor before December 12.",
+  "audience": "all",
+  "type": "attendance",
+  "readBy": [],
+  "createdAt": {
+    "$date": "2026-12-03T22:15:39.761Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f14"
+  },
+  "id": "NTF03",
+  "title": "Fee Payment Window Open",
+  "message": "Lab and Examination fees are due by December 18. Pay online in Fees & Payments.",
+  "audience": "student",
+  "type": "fees",
+  "readBy": [],
+  "createdAt": {
+    "$date": "2026-12-03T14:15:39.761Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f15"
+  },
+  "id": "NTF04",
+  "title": "Cafeteria Winter Specials Live",
+  "message": "Pre-book your lunch table and meal combo online to skip the 1:00 PM queue.",
+  "audience": "all",
+  "type": "cafeteria",
+  "readBy": [],
+  "createdAt": {
+    "$date": "2026-12-03T06:15:39.761Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b12632b5b0b28ec140c1f28"
+  },
+  "id": "NTF47197",
+  "title": "Fee Payment Confirmed (RCP-21452)",
+  "message": "AI Compute Lab & Library Fee of Rs. 4800 paid via UPI.",
+  "audience": "student",
+  "type": "fees",
+  "readBy": [],
+  "createdAt": {
+    "$date": "2026-12-04T06:52:27.197Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b126dbb5b0b28ec140c1f2a"
+  },
+  "id": "NTF51576",
+  "title": "Cafeteria Booking Confirmed (CAF-3435)",
+  "message": "Table T3 (Central Atrium) at 01:15 PM - 02:00 PM • 2 meal item(s) • Rs. 180",
+  "audience": "all",
+  "type": "cafeteria",
+  "readBy": [],
+  "createdAt": {
+    "$date": "2026-12-04T07:37:31.576Z"
+  }
+}]

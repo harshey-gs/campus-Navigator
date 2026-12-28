@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f07"
+  },
+  "id": "EVT01",
+  "title": "Annual AI Systems Hackathon",
+  "date": "2026-12-08",
+  "time": "09:30 AM",
+  "venue": "Seminar Hall Chanakya",
+  "organizer": "CS Department",
+  "registered": 118,
+  "capacity": 180,
+  "description": "Twenty four hour team build focused on campus automation and student productivity."
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f08"
+  },
+  "id": "EVT02",
+  "title": "Placement Readiness Clinic",
+  "date": "2026-12-12",
+  "time": "02:00 PM",
+  "venue": "Lecture Room B204",
+  "organizer": "Career Cell",
+  "registered": 54,
+  "capacity": 70,
+  "description": "Mock technical interviews and portfolio reviews with alumni engineers."
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f09"
+  },
+  "id": "EVT03",
+  "title": "Embedded Robotics Workshop",
+  "date": "2026-12-16",
+  "time": "11:00 AM",
+  "venue": "Electronics Wing 108",
+  "organizer": "Robotics Club",
+  "registered": 31,
+  "capacity": 40,
+  "description": "Hands on microcontroller sensor integration and PID control tuning."
+}]

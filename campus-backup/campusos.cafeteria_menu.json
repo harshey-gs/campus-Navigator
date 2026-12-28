@@ -1,0 +1,208 @@
+[{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531c6"
+  },
+  "id": "SI01",
+  "name": "Idli Vada Sambar & Coconut Chutney",
+  "category": "Breakfast",
+  "price": 60,
+  "veg": true,
+  "prepTime": "8 mins",
+  "calories": "340 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531c7"
+  },
+  "id": "SI02",
+  "name": "Ghee Masala Dosa & Filter Coffee",
+  "category": "Breakfast",
+  "price": 85,
+  "veg": true,
+  "prepTime": "10 mins",
+  "calories": "450 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531c8"
+  },
+  "id": "SI03",
+  "name": "Ven Pongal & Medu Vada",
+  "category": "Breakfast",
+  "price": 75,
+  "veg": true,
+  "prepTime": "8 mins",
+  "calories": "410 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531c9"
+  },
+  "id": "SI04",
+  "name": "Rava Onion Uttapam",
+  "category": "Breakfast",
+  "price": 80,
+  "veg": true,
+  "prepTime": "10 mins",
+  "calories": "380 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531ca"
+  },
+  "id": "SI05",
+  "name": "Pesarattu & Ginger Chutney",
+  "category": "Breakfast",
+  "price": 85,
+  "veg": true,
+  "prepTime": "10 mins",
+  "calories": "390 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531cb"
+  },
+  "id": "SI06",
+  "name": "Traditional South Indian Banana Leaf Meals",
+  "category": "Main Meals",
+  "price": 130,
+  "veg": true,
+  "prepTime": "10 mins",
+  "calories": "720 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531cc"
+  },
+  "id": "SI07",
+  "name": "Bisi Bele Bath & Boondi Raita",
+  "category": "Main Meals",
+  "price": 95,
+  "veg": true,
+  "prepTime": "8 mins",
+  "calories": "520 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531cd"
+  },
+  "id": "SI08",
+  "name": "Curd Rice & Mango Pickle",
+  "category": "Main Meals",
+  "price": 70,
+  "veg": true,
+  "prepTime": "5 mins",
+  "calories": "390 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531ce"
+  },
+  "id": "SI09",
+  "name": "Chettinad Chicken Biryani & Salna",
+  "category": "Main Meals",
+  "price": 180,
+  "veg": false,
+  "prepTime": "12 mins",
+  "calories": "680 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531cf"
+  },
+  "id": "SI10",
+  "name": "Malabar Parotta & Vegetable Kurma",
+  "category": "Main Meals",
+  "price": 110,
+  "veg": true,
+  "prepTime": "10 mins",
+  "calories": "540 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531d0"
+  },
+  "id": "SI11",
+  "name": "Maddur Vada & Banana Bajji (3 pcs)",
+  "category": "Snacks",
+  "price": 50,
+  "veg": true,
+  "prepTime": "6 mins",
+  "calories": "290 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531d1"
+  },
+  "id": "SI12",
+  "name": "Mysore Bonda & Kara Chutney",
+  "category": "Snacks",
+  "price": 45,
+  "veg": true,
+  "prepTime": "6 mins",
+  "calories": "260 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531d2"
+  },
+  "id": "SI13",
+  "name": "Kuzhi Paniyaram (6 pcs) & Mint Chutney",
+  "category": "Snacks",
+  "price": 65,
+  "veg": true,
+  "prepTime": "8 mins",
+  "calories": "310 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531d3"
+  },
+  "id": "SI14",
+  "name": "Kumbakonam Degree Filter Coffee",
+  "category": "Beverages",
+  "price": 35,
+  "veg": true,
+  "prepTime": "4 mins",
+  "calories": "90 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531d4"
+  },
+  "id": "SI15",
+  "name": "Spiced Neer Mor (Buttermilk)",
+  "category": "Beverages",
+  "price": 30,
+  "veg": true,
+  "prepTime": "3 mins",
+  "calories": "65 kcal",
+  "available": true
+},
+{
+  "_id": {
+    "$oid": "6b2d37641689c7d59b7531d5"
+  },
+  "id": "SI16",
+  "name": "Elaneer (Tender Coconut) Cooler",
+  "category": "Beverages",
+  "price": 55,
+  "veg": true,
+  "prepTime": "3 mins",
+  "calories": "80 kcal",
+  "available": true
+}]

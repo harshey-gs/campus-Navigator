@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f03"
+  },
+  "id": "FEE01",
+  "studentId": "CS2401",
+  "title": "Semester 5 Tuition Fee",
+  "category": "Tuition",
+  "amount": 42500,
+  "dueDate": "2026-12-15",
+  "status": "Paid",
+  "paidAt": "2026-11-18",
+  "receiptId": "RCP-88412",
+  "method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f04"
+  },
+  "id": "FEE02",
+  "studentId": "CS2401",
+  "title": "AI Compute Lab & Library Fee",
+  "category": "Laboratory",
+  "amount": 4800,
+  "dueDate": "2026-12-18",
+  "status": "Paid",
+  "paidAt": "2026-12-04",
+  "receiptId": "RCP-21452",
+  "method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f05"
+  },
+  "id": "FEE03",
+  "studentId": "CS2401",
+  "title": "End Semester Examination Fee",
+  "category": "Examination",
+  "amount": 1850,
+  "dueDate": "2026-12-14",
+  "status": "Pending",
+  "paidAt": null,
+  "receiptId": null,
+  "method": null
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f06"
+  },
+  "id": "FEE04",
+  "studentId": "CS2402",
+  "title": "Semester 5 Tuition Fee",
+  "category": "Tuition",
+  "amount": 42500,
+  "dueDate": "2026-12-15",
+  "status": "Pending",
+  "paidAt": null,
+  "receiptId": null,
+  "method": null
+}]

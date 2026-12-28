@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1ef6"
+  },
+  "id": "STF101",
+  "name": "Tanushree",
+  "department": "Electronics and communication",
+  "subjects": [
+    "UE26EC1101 Engineering Mathematics-i with Simulation"
+  ],
+  "room": "Third Floor- 60",
+  "email": "tanushree@gmu.ac.in",
+  "status": "Available",
+  "designation": "Assistant Proffesor"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1ef7"
+  },
+  "id": "STF102",
+  "name": "Mr.Ananda M K",
+  "department": "Electronics and communication",
+  "designation": "Assistant Professor",
+  "subjects": [
+    "UE26EC1102 Fundamental of Electronics With Practice"
+  ],
+  "room": "Third Floor- 60",
+  "email": "anandamk@gmu.ac.in",
+  "status": "In Class"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1ef8"
+  },
+  "id": "STF103",
+  "name": "Dr.Prakash Kuravatti",
+  "department": "Electronics and communication",
+  "designation": "Associate Professor",
+  "subjects": [
+    "UE26EC1103 Elements of Electrical Engineering with Practice"
+  ],
+  "room": "Third Floor- 60",
+  "email": "siddharth@campusos.edu",
+  "status": "Available"
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1ef9"
+  },
+  "id": "STF104",
+  "name": "Mrs.Tanushree T N",
+  "department": "Electronics and communication",
+  "designation": "Assistant Professor",
+  "subjects": [
+    "UG26AI1101 Introduction to AI"
+  ],
+  "room": "Third Floor- 60",
+  "email": "tanushreetn@gmu.ac.in",
+  "status": "Available"
+}]

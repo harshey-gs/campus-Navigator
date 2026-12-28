@@ -1,0 +1,45 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1eed"
+  },
+  "userId": "CS2401",
+  "name": "Dhanya",
+  "email": "dhanyathasm@gmail.com",
+  "passwordHash": "82a4161f985d91c3d75d4471244b9560:6f6fc9be4d44cd8d2b336bc8c66df664c396afac4cf5bd6e8b71aff1bf8f3a225543ebba7dfe74ede7036a2b21688a5bc5cada4f6e9848c94699d68847cfca95",
+  "role": "student",
+  "department": "Computer Science",
+  "semester": 5,
+  "createdAt": {
+    "$date": "2026-12-04T06:15:39.535Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1eee"
+  },
+  "userId": "CS2402",
+  "name": "Meera Nair",
+  "email": "meera@campusos.edu",
+  "passwordHash": "bc834c615b8c168f4564b1c6604056c8:acec3552d5f6a1385134ddab980cbda83438da9590e7d655249026fdf07fba0c413a0ed87df3f4b47fd3f0ba27d4fcf9e86e93b1688e5c92b18243b947ba4999",
+  "role": "student",
+  "department": "Computer Science",
+  "semester": 5,
+  "createdAt": {
+    "$date": "2026-12-04T06:15:39.575Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1eef"
+  },
+  "userId": "STF101",
+  "name": "Tanushree",
+  "email": "tanushree@gmu.ac.in",
+  "passwordHash": "3efc39172b5c8837262c35c115666de3:0ae5358479e2d0556ae0454eedfd8efe99171d79127647f1cc6acb38cf4e2efb98c4ab7598a35e76674f44aeeafb2ebe4b3dae08cca7bd76f614376dd31d716f",
+  "role": "staff",
+  "department": "Computer Science",
+  "designation": "Associate Professor",
+  "createdAt": {
+    "$date": "2026-12-04T06:15:39.616Z"
+  }
+}]

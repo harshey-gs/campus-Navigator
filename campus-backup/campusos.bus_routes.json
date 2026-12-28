@@ -1,0 +1,362 @@
+[{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691f5"
+  },
+  "code": "1a",
+  "order": 1,
+  "name": "Belludi",
+  "timings": "6.50 / 7.50 / 8.50 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.01.00 PM (1).jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Belludi",
+    "Bypass",
+    "Vidyanagar Petrol Bunk",
+    "Srikanth Talkies",
+    "Shivamogga Circle",
+    "Harapanahalli Circle",
+    "KSRTC Bus Stand",
+    "Reliance Petrol Bunk",
+    "Railway Gate",
+    "Doddabathi",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691f6"
+  },
+  "code": "1b",
+  "order": 2,
+  "name": "Guttur",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.00.59 PM (1).jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Guttur",
+    "St. Johns School",
+    "Mysore Kirloskar Ltd.",
+    "A.K. Colony",
+    "Harapanahalli Circle",
+    "KSRTC Bus Stand",
+    "Reliance Petrol Bunk",
+    "Railway Gate",
+    "Amaravathi",
+    "Court",
+    "Doddabathi",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691f7"
+  },
+  "code": "1c",
+  "order": 3,
+  "name": "Kumarapatnam",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.00.59 PM.jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Kumarpatnam",
+    "Raghavendra Temple",
+    "Harapanahalli Circle",
+    "KSRTC Bus Stand",
+    "Reliance Petrol Bunk",
+    "Railway Gate",
+    "Doddabathi",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691f8"
+  },
+  "code": "2",
+  "order": 4,
+  "name": "Alur",
+  "timings": "6.00 / 7.00 AM",
+  "arrival": "7.50 / 8.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.00.58 PM (1).jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Alur Hatti",
+    "Alur",
+    "Mallapura",
+    "Kadajji",
+    "Putaknal",
+    "Bethur",
+    "Petrol Bunk",
+    "Basapura Cross",
+    "Ganesh Bhavan",
+    "Sulthan Gold Palace",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691f9"
+  },
+  "code": "3",
+  "order": 5,
+  "name": "Kadlebalu",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.00.58 PM.jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Anjaneya Temple",
+    "SBI ATM",
+    "Ninchana School",
+    "Society",
+    "KSS College",
+    "Durgambika School",
+    "Chikkamani Badavane",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691fa"
+  },
+  "code": "4",
+  "order": 6,
+  "name": "Saraswati Badavane",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.00.57 PM (1).jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Water Tank",
+    "Roti Ghar",
+    "Venkateshwara Temple",
+    "Boys Hostel Road",
+    "Anjaneya Temple",
+    "Bhadra PU College",
+    "Canara Bank",
+    "BIET Backside Gate",
+    "Shamanur",
+    "Batli Building",
+    "Bapuji Kalyana Mantapa",
+    "MBA College Cross",
+    "SS Layout",
+    "Bhantrubhavana",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691fb"
+  },
+  "code": "5",
+  "order": 7,
+  "name": "Ramanagara",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.01.01 PM (2).jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Baghirathi Circle",
+    "Kalidasa Circle",
+    "D R Circle",
+    "Saibaba Temple",
+    "SS Hospital",
+    "Ramanagara",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691fc"
+  },
+  "code": "6",
+  "order": 8,
+  "name": "Vidhyanagar",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.00.57 PM (2).jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Stadium",
+    "Nituvalli Circle",
+    "Govt. ITI College",
+    "More Shop",
+    "Vani Ricemill",
+    "Syndicate Bank",
+    "Ganesha Temple",
+    "Vidyanagar 6th Bus Stop",
+    "Vidyanagar 5th Bus Stop",
+    "Anjaneya Temple",
+    "Eshwara Temple",
+    "Vidyanagar 2nd Bus Stop",
+    "Vidyanagar 1st Bus Stop",
+    "Nuthan College",
+    "SRP School",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691fd"
+  },
+  "code": "7",
+  "order": 9,
+  "name": "Bada Cross",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.00.57 PM.jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Ganesha Temple",
+    "Avaragere",
+    "DCM",
+    "KSRTC Bus Stand",
+    "Sulthan Gold Palace",
+    "Ahaar 2000",
+    "High School Field",
+    "Aruna Talkies",
+    "Vinobhanagar",
+    "Pooja Hotel",
+    "LIC Office Branch 2",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691fe"
+  },
+  "code": "8",
+  "order": 10,
+  "name": "Anjaneya Badavane",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.01.01 PM (2).jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Anjaneya Badavane",
+    "Vidyanagar Petrol Bunk",
+    "Srikanth Talkies",
+    "Shivamogga Circle",
+    "Harapanahalli Circle",
+    "KSRTC Bus Stand",
+    "Doddabathi",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d3691ff"
+  },
+  "code": "9",
+  "order": 11,
+  "name": "KSFC",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.01.01 PM (1).jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Ring Road Circle",
+    "Perfect Driving School",
+    "Soukhyada Hospital",
+    "Water Tank",
+    "Gundi Circle",
+    "Vidyarthi Bhavan",
+    "KEB Circle",
+    "Jayadeva Circle",
+    "High School Field",
+    "Aruna Talkies",
+    "Vinobhanagara",
+    "Pooja Hotel",
+    "LIC Office Branch 2",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d369200"
+  },
+  "code": "10",
+  "order": 12,
+  "name": "Kondajji",
+  "timings": "6.40 / 7.40 / 8.40 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.01.01 PM.jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Kondajji",
+    "Kakkargolla",
+    "Avaragolla",
+    "Yeragunti",
+    "Ashok Nagara",
+    "RTO Office",
+    "Medplus",
+    "Sibara",
+    "Shivali Talkies",
+    "New Court",
+    "LIC Office",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d369201"
+  },
+  "code": "11",
+  "order": 13,
+  "name": "Budhal Road",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.00.57 PM (2).jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Budhal Road",
+    "Stadium",
+    "Nituvalli Circle",
+    "Govt. ITI College",
+    "Vidyanagar",
+    "Nuthan College",
+    "SRP School",
+    "GMIT (Arrival)"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2d314e730c5c277d369202"
+  },
+  "code": "12",
+  "order": 14,
+  "name": "Hondada Circle",
+  "timings": "7.00 / 8.00 / 9.00 AM",
+  "arrival": "7.50 / 8.50 / 9.50 AM",
+  "contact": "9448873484",
+  "image": "/bus_route/WhatsApp Image 2026-12-24 at 8.01.00 PM.jpeg",
+  "stops": [
+    "GMIT (Departure)",
+    "Hondada Circle",
+    "Sibara Circle",
+    "Double Road",
+    "Shivali Talkies",
+    "Forest Office",
+    "Food Court",
+    "Pooja Hotel",
+    "LIC Office Branch 2",
+    "Sub Registrar Office",
+    "GMIT (Arrival)"
+  ]
+}]

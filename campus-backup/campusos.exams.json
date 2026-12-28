@@ -1,0 +1,52 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1eff"
+  },
+  "id": "EXM01",
+  "courseCode": "UE26EC1101",
+  "title": "Engineering Mathematics-i with Simulation",
+  "date": "2026-12-18",
+  "time": "09:30 AM - 12:30 PM",
+  "room": "Exam Hall 305",
+  "type": "End Semester",
+  "maxMarks": 100
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f00"
+  },
+  "id": "EXM02",
+  "courseCode": "UE26EC1102",
+  "title": "Fundamental of Electronics With Practice",
+  "date": "2026-12-21",
+  "time": "09:30 AM - 12:30 PM",
+  "room": "Exam Hall 215",
+  "type": "End Semester",
+  "maxMarks": 100
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f01"
+  },
+  "id": "EXM03",
+  "courseCode": "UE26EC1103",
+  "title": "Elements of Electrical Engineering with Practice",
+  "date": "2026-12-23",
+  "time": "02:00 PM - 05:00 PM",
+  "room": "Exam Hall 108",
+  "type": "End Semester",
+  "maxMarks": 100
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1f02"
+  },
+  "id": "EXM04",
+  "courseCode": "UG26AI1101",
+  "title": "Introduction to AI",
+  "date": "2026-12-26",
+  "time": "09:30 AM - 12:30 PM",
+  "room": "Exam Hall 335",
+  "type": "End Semester",
+  "maxMarks": 100
+}]

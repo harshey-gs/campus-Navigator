@@ -1,0 +1,68 @@
+[{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1ef0"
+  },
+  "id": "U26E02EC145",
+  "name": "Anagha S",
+  "department": "Electronics and communication",
+  "semester": 1,
+  "attendance": 91.4,
+  "skills": [
+    "Python",
+    "Machine Learning",
+    "Embeded C"
+  ],
+  "interests": "Applied AI and Embeded Engineering",
+  "marks": 98
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1ef1"
+  },
+  "id": "U26E02EC060",
+  "name": "Bhavya MS",
+  "department": "Electronics and communication",
+  "semester": 1,
+  "attendance": 68.2,
+  "skills": [
+    "JavaScript",
+    "UI Design",
+    "React"
+  ],
+  "interests": "Frontend Systems and Product Design",
+  "marks": 50
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1ef2"
+  },
+  "id": "U26E02EC068",
+  "name": "Chinmayi S",
+  "department": "Electronics and communication",
+  "semester": 1,
+  "attendance": 72.5,
+  "skills": [
+    "C++",
+    "Embedded Systems",
+    "PCB"
+  ],
+  "interests": "Robotics and IoT Hardware",
+  "marks": 96
+},
+{
+  "_id": {
+    "$oid": "6b125a8b5b0b28ec140c1ef3"
+  },
+  "id": "U26E02EC154",
+  "name": "Dhanyatha SM",
+  "department": "Electronics and communication",
+  "semester": 1,
+  "attendance": 94.8,
+  "skills": [
+    "C programming",
+    "Verilog",
+    "Python"
+  ],
+  "interests": "Distributed Systems and VLSI ",
+  "marks": 100
+}]
